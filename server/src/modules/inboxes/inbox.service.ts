@@ -28,7 +28,7 @@ export const inboxService = {
       userId,
       address,
       domain,
-      type: input.type,
+      type: input.type || 'temporary',
       displayName: input.displayName || address.split('@')[0],
       expiresAt,
       maxMessages: input.capacity ?? input.maxMessages ?? 100,
